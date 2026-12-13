@@ -1,0 +1,9 @@
+Complete the examination from the provided paper, following its requirements, conditions, filenames, and folder structure exactly.
+
+Create the finished folder directly at C:\2500290109009, so it appears in the C: drive root shown in File Explorer. Don’t place it on the Desktop or inside outputs, Documents\Codex, or another nested folder. If you can’t write there, request permission before creating files.
+
+Include mcq.txt and the q1, q2, and q3 folders with every required file. Preserve the provided app.py and requirements.txt without changing their contents. Keep the submission natural and straightforward; don’t add unnecessary explanations or comments. Include comments only where the paper asks for them.
+
+Check every answer and file against the paper before finishing. In particular, MCQ 3 is a, and the Helm template must not reference an image repository value that isn’t defined in values.yaml.
+
+Finally, open C:\2500290109009in File Explorer so I can see it at the C: drive root. Don’t open a different copy or only show a deeply nested workspace folder.
